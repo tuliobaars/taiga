@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="0.72" cy="0.06" r="1.1">
+      <stop offset="0" stop-color="#192338"/>
+      <stop offset="0.6" stop-color="#0b0d13"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#2997ff"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#818cf8"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .title { font-size: 26px; font-weight: 800; fill: #eef0f6; letter-spacing: -0.02em; }
+      .sub { font-size: 13.5px; fill: #9aa3b8; }
+      .panel-title { font-size: 13.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; }
+      .card { fill: #141824; stroke: rgba(255,255,255,0.10); stroke-width: 1; }
+      .h { font-size: 14px; font-weight: 750; fill: #eef0f6; }
+      .t { font-size: 11.8px; fill: #b8bfd0; }
+      .f { font-size: 10.2px; fill: #7d869b; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .num { font-size: 12.5px; font-weight: 800; fill: #0b0d13; }
+      .lab { font-size: 11.5px; font-weight: 700; fill: #5eead4; }
+      .labg { font-size: 11px; font-weight: 600; fill: #9aa3b8; }
+      .flowIndigo { stroke: #818cf8; stroke-width: 2.1; fill: none; }
+      .flowTeal { stroke: #2dd4bf; stroke-width: 2.1; fill: none; }
+      .flowAmber { stroke: #fbbf24; stroke-width: 2.1; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="660" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="38" height="38" rx="10" fill="url(#logo)"/>
+  <path d="M40 35 h18 M49 35 v18" stroke="#0b0d13" stroke-width="3" stroke-linecap="round"/>
+  <text x="80" y="45" class="title">How the Taiga design system works</text>
+  <text x="80" y="66" class="sub">Two visual voices (Lumen &amp; Neue), one R token/audit toolkit, and one host-safe UI shipped to Shiny, Quarto &amp; HTML</text>
+
+  <!-- Column 1: Two Visual Voices -->
+  <rect x="30" y="102" width="248" height="404" rx="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+  <text x="48" y="130" class="panel-title" fill="#cfd5e4">Two Design Languages</text>
+
+  <rect x="46" y="148" width="216" height="148" rx="12" fill="rgba(99,102,241,0.10)" stroke="#818cf8" stroke-opacity="0.6"/>
+  <text x="60" y="174" class="h">Lumen  ·  Cinematic</text>
+  <text x="60" y="194" class="t">High-contrast glass UI,</text>
+  <text x="60" y="211" class="t">stories &amp; creative studios</text>
+  <text x="60" y="232" class="t" fill="#c7d2fe">QuantSkill · lumenJourney</text>
+  <text x="60" y="249" class="t" fill="#c7d2fe">DirectoR · RockShiny</text>
+  <text x="60" y="280" class="f">inst/css/lumen-tokens.css</text>
+
+  <rect x="46" y="310" width="216" height="126" rx="12" fill="rgba(20,184,166,0.10)" stroke="#2dd4bf" stroke-opacity="0.6"/>
+  <text x="60" y="336" class="h">Neue  ·  Enterprise</text>
+  <text x="60" y="356" class="t">Minimalist, high-density</text>
+  <text x="60" y="373" class="t">analytical workbenches</text>
+  <text x="60" y="394" class="t" fill="#99f6e4">teal_neue · BlockR</text>
+  <text x="60" y="422" class="f">inst/css/neue-tokens.css</text>
+
+  <text x="48" y="464" class="f">inst/guides/{lumen,neue}/</text>
+  <text x="48" y="482" class="f">STYLEGUIDE · REQUIREMENTS</text>
+
+  <!-- Column 2: R Package API -->
+  <rect x="318" y="102" width="404" height="404" rx="18" fill="rgba(99,102,241,0.07)" stroke="#818cf8" stroke-opacity="0.55"/>
+  <text x="340" y="130" class="panel-title" fill="#a5b4fc">taiga R Package API  ·  R/</text>
+
+  <g>
+    <rect x="338" y="146" width="364" height="74" rx="12" class="card"/>
+    <circle cx="362" cy="183" r="13" fill="#818cf8"/><text x="362" y="187.5" class="num" text-anchor="middle">1</text>
+    <text x="384" y="170" class="h">Choose Framework &amp; Guides</text>
+    <text x="384" y="189" class="t">match reader &amp; density; inspect app tokens</text>
+    <text x="384" y="207" class="f">taiga_choose_framework() · taiga_guide()</text>
+  </g>
+
+  <g>
+    <rect x="338" y="232" width="364" height="74" rx="12" class="card"/>
+    <circle cx="362" cy="269" r="13" fill="#2dd4bf"/><text x="362" y="273.5" class="num" text-anchor="middle">2</text>
+    <text x="384" y="256" class="h">Inject Tokens &amp; Themes</text>
+    <text x="384" y="275" class="t">CSS variables, htmlDependency &amp; bslib</text>
+    <text x="384" y="293" class="f">taiga_tokens() · taiga_bs_theme()</text>
+  </g>
+
+  <g>
+    <rect x="338" y="318" width="364" height="74" rx="12" class="card"/>
+    <circle cx="362" cy="355" r="13" fill="#fbbf24"/><text x="362" y="359.5" class="num" text-anchor="middle">3</text>
+    <text x="384" y="342" class="h">Audit WCAG Contrast &amp; Assets</text>
+    <text x="384" y="361" class="t">AA/AAA contrast checks + asset linter</text>
+    <text x="384" y="379" class="f">taiga_contrast_audit() · taiga_wcag()</text>
+  </g>
+
+  <g>
+    <rect x="338" y="404" width="364" height="84" rx="12" class="card"/>
+    <circle cx="362" cy="446" r="13" fill="#38bdf8"/><text x="362" y="450.5" class="num" text-anchor="middle">4</text>
+    <text x="384" y="428" class="h">Build One Host-Safe Fragment</text>
+    <text x="384" y="447" class="t">namespaced CSS + inline JSON data script</text>
+    <text x="384" y="465" class="t">one UI artifact packaged for every host</text>
+    <text x="384" y="481" class="f">taiga_fragment() · taiga_json_script()</text>
+  </g>
+
+  <path d="M520 220 v12" class="flowIndigo" marker-end="url(#arrowIndigo)"/>
+  <path d="M520 306 v12" class="flowTeal" marker-end="url(#arrowTeal)"/>
+  <path d="M520 392 v12" class="flowAmber" marker-end="url(#arrowAmber)"/>
+
+  <!-- Column 3: Triple Delivery Model -->
+  <rect x="794" y="102" width="376" height="404" rx="18" fill="rgba(20,184,166,0.07)" stroke="#2dd4bf" stroke-opacity="0.55"/>
+  <text x="814" y="130" class="panel-title" fill="#5eead4">Triple Delivery  ·  DLV</text>
+
+  <rect x="814" y="148" width="336" height="102" rx="12" class="card"/>
+  <text x="830" y="174" class="h">1. Shiny Application</text>
+  <text x="830" y="193" class="t">live server compute, secrets, big data,</text>
+  <text x="830" y="211" class="t">multi-user state &amp; RPC transport</text>
+  <text x="830" y="236" class="f">taiga_shiny_app(fragment)</text>
+
+  <rect x="814" y="264" width="336" height="102" rx="12" class="card"/>
+  <text x="830" y="290" class="h">2. Quarto Document</text>
+  <text x="830" y="309" class="t">narrative commentary wrapped around live</text>
+  <text x="830" y="327" class="t">interactive blocks; embed-resources ready</text>
+  <text x="830" y="352" class="f">taiga_export_quarto() · taiga_quarto_block()</text>
+
+  <rect x="814" y="380" width="336" height="108" rx="12" fill="rgba(45,212,191,0.08)" stroke="#2dd4bf" stroke-opacity="0.55"/>
+  <text x="830" y="406" class="h">3. Standalone Offline HTML</text>
+  <text x="830" y="425" class="t">one self-contained .html file: zero server,</text>
+  <text x="830" y="443" class="t">e-mailable, print-ready, opens via file://</text>
+  <text x="830" y="472" class="f">taiga_export_html(fragment, "app.html")</text>
+
+  <!-- Inter-column arrows -->
+  <path d="M278 268 H318" class="flowIndigo" marker-end="url(#arrowIndigo)"/>
+  <path d="M722 446 C 756 446, 756 200, 794 200" class="flowTeal" marker-end="url(#arrowTeal)"/>
+  <path d="M722 446 C 756 446, 760 315, 794 315" class="flowTeal" marker-end="url(#arrowTeal)"/>
+  <path d="M722 446 H794" class="flowTeal" marker-end="url(#arrowTeal)"/>
+  <text x="758" y="468" class="lab" text-anchor="middle">1 fragment</text>
+  <text x="758" y="483" class="labg" text-anchor="middle">3 hosts</text>
+
+  <!-- Bottom Ecosystem Bar -->
+  <rect x="30" y="544" width="1140" height="90" rx="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="52" y="572" class="panel-title" fill="#cfd5e4">Six Production Applications Powered by Taiga</text>
+
+  <rect x="52" y="584" width="686" height="34" rx="8" fill="rgba(99,102,241,0.12)" stroke="#818cf8" stroke-opacity="0.5"/>
+  <text x="395" y="605" class="t" text-anchor="middle"><tspan fill="#c7d2fe" font-weight="700">Lumen</tspan>  ·  QuantSkill  ·  lumenJourney  ·  DirectoR  ·  RockShiny  (+ WorldWrapped)</text>
+
+  <rect x="754" y="584" width="394" height="34" rx="8" fill="rgba(20,184,166,0.12)" stroke="#2dd4bf" stroke-opacity="0.5"/>
+  <text x="951" y="605" class="t" text-anchor="middle"><tspan fill="#99f6e4" font-weight="700">Neue</tspan>  ·  teal_neue  ·  BlockR</text>
+</svg>

@@ -7,5 +7,3 @@
 ^tools$
 ^doc$
 ^Meta$
-^renv$
-^renv\.lock$
